@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Calculator</title>
+</head>
+
+<body bgcolor="lightblue">
+
+<center>
+
+    <div style="background-color:white;
+    width:300px; padding:30px; border-radius:20px;">
+
+        <h1 style="color:purple;">
+            simple Calculator
+        </h1>
+
+        <input type="number" id="num1"
+        placeholder="Enter first number">
+
+        <br><br>
+
+        <input type="number" id="num2"
+        placeholder="Enter second number">
+
+        <br><br>
+
+        <button onclick="calculate('+')"
+        style="background-color:green;color:white;padding:10px;">
+            +
+        </button>
+
+        <button onclick="calculate('-')"
+        style="background-color:red;color:white;padding:10px;">
+            -
+        </button>
+
+        <button onclick="calculate('*')"
+        style="background-color:blue;color:white;padding:10px;">
+            *
+        </button>
+
+        <button onclick="calculate('/')"
+        style="background-color:purple;color:white;padding:10px;">
+            /
+        </button>
+
+        <h2 id="result" style="color:green;">
+            Result appears here
+        </h2>
+
+    </div>
+
+</center>
+
+<script src="script.js"></script>
+
+</body>
+</html>
